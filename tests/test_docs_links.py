@@ -60,8 +60,8 @@ IMAGE = re.compile(r"!\[([^\]]*)\]\(([^()\s]+)\)")
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 PNG_LIMIT = 400 * 1024
 GIF_LIMIT = 3 * 1024 * 1024
-HOLOPHYTE = "https://github.com/wevial/holophyte"
-MERGED_PRS = "https://github.com/wevial/lotuspod/pulls?q=is%3Apr+is%3Amerged"
+HOLOPHYTE = "https://github.com/kokovial/holophyte"
+MERGED_PRS = "https://github.com/kokovial/lotuspod/pulls?q=is%3Apr+is%3Amerged"
 # The parts the architecture diagram's node labels must each name.
 ARCHITECTURE_NODES = ("lotuspod serve", "Agent socket", "SQLite", "Cloudflare Access",
                       "Cloudflare Tunnel", "the default responder", "lotuspod publish")

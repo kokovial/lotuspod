@@ -33,7 +33,7 @@ Lotuspod is a personal project, and issues are off.
 - **Self-hosted and open source.** It runs on your own writer host behind
   your own access control, under the [MIT license](LICENSE).
 - **Built for a factory.** It is the review surface
-  [Holophyte](https://github.com/wevial/holophyte) publishes its reports and
+  [Holophyte](https://github.com/kokovial/holophyte) publishes its reports and
   plans to.
 
 ## See it
@@ -157,12 +157,12 @@ live d3 chart, notes and a decision.
 
 ## How it was built
 
-Lotuspod is built by [Holophyte](https://github.com/wevial/holophyte), an
+Lotuspod is built by [Holophyte](https://github.com/kokovial/holophyte), an
 agent factory. Each change starts as a ticket with acceptance criteria and
 verify commands. An agent implements it in an isolated worktree, the verify
 commands run, and a different agent reviews it. A pull request then runs the
 required `unit` check and merges. The
-[merged pull requests](https://github.com/wevial/lotuspod/pulls?q=is%3Apr+is%3Amerged)
+[merged pull requests](https://github.com/kokovial/lotuspod/pulls?q=is%3Apr+is%3Amerged)
 are the record.
 
 ## Security

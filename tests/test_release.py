@@ -49,8 +49,8 @@ FULL_SHA = re.compile(r"^[0-9a-f]{40}$")
 # The theme script the broken wheel leaves out.
 DROPPED_SCRIPT = "live-page.js"
 IMAGES = ("loop.gif", "thread.png", "decisions.png", "passage.png")
-RAW = "https://raw.githubusercontent.com/wevial/lotuspod"
-BLOB = "https://github.com/wevial/lotuspod/blob"
+RAW = "https://raw.githubusercontent.com/kokovial/lotuspod"
+BLOB = "https://github.com/kokovial/lotuspod/blob"
 # A `](` target with no scheme that isn't a bare anchor.
 RELATIVE_TARGET = re.compile(r"\]\((?![A-Za-z][A-Za-z0-9+.-]*:|#|//)[^)]*\)")
 FENCED = re.compile(r"(?ms)^```.*?^```[ \t]*$")
@@ -538,7 +538,7 @@ class ReleasingDocsTests(unittest.TestCase):
     def test_names_the_trusted_publisher_and_the_environment(self):
         flat = " ".join(self.section.split())
         self.assertIn("trusted publisher", flat)
-        for needle in ("project `lotuspod`", "owner `wevial`", "repository `lotuspod`",
+        for needle in ("project `lotuspod`", "owner `kokovial`", "repository `lotuspod`",
                        "workflow `release.yml`", "environment `pypi`"):
             with self.subTest(needle=needle):
                 self.assertIn(needle, flat)

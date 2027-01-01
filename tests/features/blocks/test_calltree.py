@@ -13,7 +13,7 @@ from lotuspod.features.blocks import calltree, refs
 from lotuspod.features.publish.markdown import to_body
 from tests.features.publish.test_markdown import parse
 
-INFO = 'repo=wevial/lotuspod sha=43b4187318733fe6aa629aaedd462adbbb147d5d'
+INFO = 'repo=kokovial/lotuspod sha=43b4187318733fe6aa629aaedd462adbbb147d5d'
 EXAMPLE = '''~ cmd_publish()             src/lotuspod/cli.py:1919
 ├─ publish_config()         src/lotuspod/cli.py:1304
 ├─ ~ to_body()              src/lotuspod/markdown.py:123
@@ -44,7 +44,7 @@ class CalltreeTests(unittest.TestCase):
         self.assertEqual([n.text() for n in nodes(root, 'calltree-guide')], GUIDES)
         chip = nodes(rows[5], 'calltree-chip')[0]
         self.assertEqual(chip.tag, 'a')
-        self.assertEqual(chip.attrs['href'], 'https://github.com/wevial/lotuspod/blob/43b4187318733fe6aa629aaedd462adbbb147d5d/src/lotuspod/calltree.py#L18')
+        self.assertEqual(chip.attrs['href'], 'https://github.com/kokovial/lotuspod/blob/43b4187318733fe6aa629aaedd462adbbb147d5d/src/lotuspod/calltree.py#L18')
         self.assertEqual(chip.text(), 'calltree.py:18')
         self.assertEqual(chip.attrs['title'], 'src/lotuspod/calltree.py:18')
 
