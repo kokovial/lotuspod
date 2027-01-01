@@ -195,7 +195,7 @@ class BuiltSiteTests(unittest.TestCase):
         self.assertIn("publishing.html", self.pages["readme.html"].hrefs)
         self.assertIn("development.html#captures", self.pages["readme.html"].hrefs)
         self.assertIn("readme.html", self.pages["publishing.html"].hrefs)
-        self.assertIn("https://github.com/wevial/lotuspod/blob/main/deploy/README.md",
+        self.assertIn("https://github.com/kokovial/lotuspod/blob/main/deploy/README.md",
                       self.pages["operating.html"].hrefs)
 
     def test_no_link_syntax_is_left_outside_code(self):

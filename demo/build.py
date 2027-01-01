@@ -92,7 +92,7 @@ INDEX_FILE = "index.html"
 DEMO_CSS = "lotuspod-demo.css"
 DEMO_JS = "lotuspod-demo.js"
 MEDIA_DIR = "media"
-GITHUB_BLOB = "https://github.com/wevial/lotuspod/blob/main/"
+GITHUB_BLOB = "https://github.com/kokovial/lotuspod/blob/main/"
 # Files publish keeps beside the pages that the site does not show.
 NOT_SHOWN = frozenset({"manifest.json"})
 

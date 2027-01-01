@@ -62,7 +62,7 @@ relative = [target for target in re.findall(r"\]\(([^\s()]+)", prose)
             if not re.match(r"[A-Za-z][A-Za-z0-9+.-]*:|#|//", target)]
 for target in relative:
     print(f"install smoke: the description links {target}, which is relative", file=sys.stderr)
-images = f"https://raw.githubusercontent.com/wevial/lotuspod/{tag}/docs/images/"
+images = f"https://raw.githubusercontent.com/kokovial/lotuspod/{tag}/docs/images/"
 missing = [name for name in ("loop.gif", "thread.png", "decisions.png", "passage.png")
            if f"]({images}{name})" not in text]
 for name in missing:

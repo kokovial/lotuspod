@@ -279,7 +279,7 @@ The converter (`lotuspod.features.publish.markdown.to_body`) takes a small subse
 A `calltree` fence takes tree guides or spaces, an optional `+` (new) or `~`
 (changed) marker followed by whitespace, a name without spaces, and `PATH:LINE`:
 
-```calltree repo=wevial/lotuspod sha=43b4187
+```calltree repo=kokovial/lotuspod sha=43b4187
 ~ publish() src/cli.py:10
 └─ + render() src/calltree.py:18
 ```

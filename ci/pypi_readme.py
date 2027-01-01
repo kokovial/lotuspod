@@ -8,8 +8,8 @@ on every branch. The release job runs this on its fresh checkout instead,
 before `python -m build`, which reads the README `pyproject.toml` names.
 
 Rewrites, in place, each markdown image `![...](PATH)` to
-`https://raw.githubusercontent.com/wevial/lotuspod/TAG/PATH`, and each other
-link `[...](PATH)` to `https://github.com/wevial/lotuspod/blob/TAG/PATH`,
+`https://raw.githubusercontent.com/kokovial/lotuspod/TAG/PATH`, and each other
+link `[...](PATH)` to `https://github.com/kokovial/lotuspod/blob/TAG/PATH`,
 keeping any `#anchor`. A target with a scheme (`https:`, `mailto:`), a
 `//host` target and a bare `#anchor` are left alone, as are code spans and
 fenced code blocks.
@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPOSITORY = "wevial/lotuspod"
+REPOSITORY = "kokovial/lotuspod"
 IMAGE_BASE = f"https://raw.githubusercontent.com/{REPOSITORY}"
 LINK_BASE = f"https://github.com/{REPOSITORY}/blob"
 TAG = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")

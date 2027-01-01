@@ -666,7 +666,7 @@ python ci/pypi_readme.py v0.1.1 && python -m build && bash ci/install_smoke.sh d
 Two settings are made once, by the maintainer, before the first tag:
 
 - On PyPI, add a pending trusted publisher (a trusted publisher once the
-  project exists) for the project `lotuspod`, with owner `wevial`,
+  project exists) for the project `lotuspod`, with owner `kokovial`,
   repository `lotuspod`, workflow `release.yml` and environment `pypi`.
 - In the repository's settings, under Environments, create the environment
   `pypi`, which the `publish` job runs in; a required reviewer there makes
